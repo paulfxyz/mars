@@ -1,0 +1,45 @@
+{
+  "coverageNotes": [
+    "YARA-X examines raw file bytes, not unpacked archive members. Files above 32 MiB, symlinks, and newline-containing paths are not submitted.",
+    "YARA-X skipped 1 entries because of its explicit file/path limits."
+  ],
+  "exitCode": 0,
+  "findings": [],
+  "finished": 5,
+  "id": "00000000-0000-4000-8000-000000000001",
+  "logPath": "/Users/example/Library/Application Support/Mars/Logs/dummy-clamav.log",
+  "note": "SYNTHETIC EXAMPLE ONLY: hand-authored using the current export schema; no real scan was performed. The headline file count is ClamAV's baseline count, not a sum of repeated source checks. Only accessible files within each engine's limits were checked. No files were changed.",
+  "outcome": "incomplete",
+  "passes": [
+    {
+      "countMeaning": "engine-reported files",
+      "engine": "ClamAV",
+      "files": 12,
+      "findings": 0,
+      "id": "00000000-0000-4000-8000-000000000002",
+      "logPath": "/Users/example/Library/Application Support/Mars/Logs/dummy-clamav.log",
+      "source": "Official ClamAV",
+      "status": "completed",
+      "warnings": 0
+    },
+    {
+      "countMeaning": "candidate files submitted; not independently confirmed",
+      "engine": "YARA-X",
+      "files": 11,
+      "findings": 0,
+      "id": "00000000-0000-4000-8000-000000000003",
+      "logPath": "/Users/example/Library/Application Support/Mars/Logs/dummy-yara-x.log",
+      "source": "Dummy local YARA-X rules",
+      "status": "completed",
+      "warnings": 0
+    }
+  ],
+  "scannedFiles": 12,
+  "scheduled": false,
+  "scope": "folders",
+  "started": 0,
+  "targets": [
+    "/Users/example/Mars Demo"
+  ],
+  "warnings": 1
+}

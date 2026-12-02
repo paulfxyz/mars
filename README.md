@@ -76,6 +76,12 @@ Explore the [native screenshot gallery](docs/SCREENSHOTS.md), including scheduli
 <img src="docs/screenshot-subscription-setup.png" width="100%" alt="Mars SecuriteInfo source disabled with neutral Not configured guidance and a Configure sources button">
 </details>
 
+## Inspect a dummy export
+
+The [public dummy-data gist](https://gist.github.com/paulfxyz/a1c2ee469fc380767d80360eb2b3beba) mirrors the [example export and field guide](docs/examples/README.md) in this repository. It is hand-authored synthetic data using the current JSON schema, not a real scan or a benchmark.
+
+Results, engine/source names and coverage summaries are exported together. Dedicated engine-version and definition-timestamp fields, a complete structured list of skipped paths, and raw log contents are **not currently included**; the guide makes those limits explicit.
+
 ## Detection sources, not a mystery bundle
 
 All unofficial sources are opt-in. Mars stages each update, validates it with the target engine, then activates it under the cross-process scan lock; a previous validated copy remains available for rollback. A successful compilation or authentication check does not establish detection accuracy.
